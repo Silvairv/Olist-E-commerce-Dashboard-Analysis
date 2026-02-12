@@ -3,7 +3,7 @@
 
 Este projeto consiste na criação de um dashboard estratégico no Power BI utilizando dados reais (anonimizados) da Olist. O foco foi analisar o volume de vendas, tendências temporais e o perfil de consumo dos usuários brasileiros entre 2016 e 2018.
 
-Tecnologias e Ferramentas
+Tecnologias e Ferramentas:
 
 Power BI: Construção do dashboard e visualizações.
 
@@ -11,7 +11,7 @@ Power Query: Limpeza e transformação de dados (ETL), incluindo o tratamento de
 
 DAX: Criação de medidas para Total de Pedidos e Rankings.
 
-Funcionalidades Implementadas
+Funcionalidades Implementadas:
 
 KPIs de Volume: Totalizador de pedidos com formatação dinâmica.
 
@@ -23,7 +23,8 @@ Top Categories: Ranking (Top N) das categorias de produtos com maior saída, oti
 
 Segmentação: Filtros interativos por ano e tratamento de dados incompletos.
 
-Insights Gerados
+Insights Gerados:
+
 Houve uma queda acentuada de pedidos em setembro, indicando a necessidade de campanhas de incentivo nesse período.
 
 O Cartão de Crédito é o motor das vendas, sugerindo que promoções de parcelamento são vitais para o negócio.
